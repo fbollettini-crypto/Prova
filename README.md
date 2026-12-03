@@ -53,3 +53,14 @@ Then review the Gmail drafts, edit as needed, and send the ones you approve.
 - No fabricated facts, hooks, or email addresses; every hook cites a source.
 - Max 2 follow-ups per prospect, ≥ 7 days apart; opt-outs honored permanently.
 - Skips anyone with an active or recent (< 90 days) HubSpot conversation.
+
+## Pawmatch app
+
+A Vite + React + TypeScript implementation of the "Shelter Dogs Tinder" mockup
+(owner swipe flow on mobile, shelter dashboard on desktop, light/dark themes).
+Design tokens live in `src/theme.ts`.
+
+```bash
+npm install
+npm run dev
+```
